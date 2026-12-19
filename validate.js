@@ -7,7 +7,7 @@ var bananasValid = false;
 
 document.addEventListener("DOMContentLoaded", function(event)
 {
-    totalcost = document.getElementById('totalcost');
+    totalcost = document.getElementById('totalCost');
 
     empty = true;
     b = document.getElementById("submitBtn");
